@@ -1,4 +1,4 @@
-# ❤**DATA: 19/02/2024**
+### ❤**DATA: 19/02/2024**
 
 Hoje foi apresentada a proposta de formação de grupos para o inicio do desenvolvimento do projeto de TCC.
 Formamos o grupo neste mesmo dia e determinamos as funções e decidimos qual seria o tema, que será "gerenciar

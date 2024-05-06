@@ -1,1 +1,0 @@
-![](https://th.bing.com/th/id/OIP.ncoGriIgZDiQ8mugwpqZSQHaFj?w=225&h=180&c=7&r=0&o=5&pid=1.7)

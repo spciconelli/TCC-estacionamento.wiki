@@ -33,5 +33,4 @@ Apresentamos para a sala a proposta do nosso projeto e recebemos um feedback pos
 ### ❤**DATA: 06/05/2024**
 
 Reescrevemos neste repositório o nosso diário de bordo. 
-
-https://th.bing.com/th/id/OIP.ncoGriIgZDiQ8mugwpqZSQHaFj?w=225&h=180&c=7&r=0&o=5&pid=1.7
+![](https://th.bing.com/th/id/OIP.ncoGriIgZDiQ8mugwpqZSQHaFj?w=225&h=180&c=7&r=0&o=5&pid=1.7)

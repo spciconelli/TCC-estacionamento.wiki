@@ -1,4 +1,4 @@
-**## Semana 1**
+## **Semana 1**
 ### ❤**DATA: 19/02/2024**
 
 Hoje foi apresentada a proposta de formação de grupos para o inicio do desenvolvimento do projeto de TCC.
@@ -14,37 +14,50 @@ como ensinado em sala.
 ## **Semana 2**
 ### ❤**DATA: 26/02/2024**
 
-Começamos a escrever a prévia da introdução do artigo.
+A orientadora da parte escrita do trabalho nos ensinou como fazer uma introdução e a fazer citações.
 
 ### ❤**DATA: 01/02/2024**
 
+A gerente da documentação orientou os integrantes da mesma a procurarem artigos e trechos que
+comprovassem a eficácia do projeto.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## **Semana 3**
 ### ❤**DATA: 04/03/2024**
 
-
+Começamos a escrever a prévia da introdução do artigo. Também tiramos duvidas acerca da escrita.
 
 ### ❤**DATA: 08/03/2024**
 
 Entregamos a prévia da introdução do artigo.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-**## Semana 4**
+##**Semana 4**
 ### ❤**DATA: 11/03/2024**
 
-Fizemos uma pesquisa e listamos os materiais necessários para o projeto e apresentamos ao professor.
+Fizemos uma pesquisa e listamos os materiais necessários para o projeto.
 
 ### ❤**DATA: 15/03/2024**
 
+Apresentamos para os professores a pesquisa e pedimos orientação sobre algumas duvidas.
 ------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 5**
 ### ❤**DATA: 18/03/2024**
+
+Procuramos diversos sites, formas, estruturas e códigos para a realização do aplicativo.
+
 ### ❤**DATA: 22/03/2024**
+
+Assistimos alguns vídeo aulas sobre códigos da linguagem que usaremos no desenvolvimento do app.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 6**
 ### ❤**DATA: 25/03/2024**
+
+Continuamos com as pesquisas do artigo do Google Academico.
+
 ### ❤**DATA: 29/03/2024**
+
+Fizemos pesquisas para termos uma noção dos materiais e custos que vamos ter.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 7**
 ### ❤**DATA: 01/04/2024**
@@ -52,6 +65,7 @@ Fizemos uma pesquisa e listamos os materiais necessários para o projeto e apres
 Com base na pesquisa feita, estruturamos uma planilha de custos e fizemos o orçamento dos materiais.
 
 ### ❤**DATA: 05/04/2024**
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 8**
 ### ❤**DATA: 08/04/2024**
@@ -75,7 +89,7 @@ Apresentamos para a sala a proposta do nosso projeto e recebemos um feedback pos
 ## **Semana 12**
 ### ❤**DATA: 06/05/2024**
 
-Reescrevemos neste repositório o nosso diário de bordo. 
+
 
 ### ❤**DATA: 10/05/2024**
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -85,6 +99,8 @@ Reescrevemos neste repositório o nosso diário de bordo.
 ### ❤**DATA: 17/05/2024**
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### ❤**DATA: 20/05/2024**
+
+
 
 ### ❤**DATA: 24/05/2024**
 

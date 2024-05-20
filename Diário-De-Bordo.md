@@ -32,7 +32,7 @@ Começamos a escrever a prévia da introdução do artigo. Também tiramos duvid
 
 Entregamos a prévia da introdução do artigo.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-##**Semana 4**
+## **Semana 4**
 ### ❤**DATA: 11/03/2024**
 
 Fizemos uma pesquisa e listamos os materiais necessários para o projeto.
@@ -40,7 +40,7 @@ Fizemos uma pesquisa e listamos os materiais necessários para o projeto.
 ### ❤**DATA: 15/03/2024**
 
 Apresentamos para os professores a pesquisa e pedimos orientação sobre algumas duvidas.
-------------------------------------------------------------------------------------------------------------------------------------------------------
+### ------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 5**
 ### ❤**DATA: 18/03/2024**
 

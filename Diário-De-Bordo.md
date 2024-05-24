@@ -53,7 +53,7 @@ Assistimos alguns vídeo aulas sobre códigos da linguagem que usaremos no desen
 ## **Semana 6**
 ### ❤**DATA: 25/03/2024**
 
-Continuamos com as pesquisas do artigo do Google Academico.
+Continuamos com as pesquisas do artigo do Google Acadêmico.
 
 ### ❤**DATA: 29/03/2024**
 
@@ -65,22 +65,31 @@ Fizemos pesquisas para termos uma noção dos materiais e custos que vamos ter.
 Com base na pesquisa feita, estruturamos uma planilha de custos e fizemos o orçamento dos materiais.
 
 ### ❤**DATA: 05/04/2024**
+Pesquisamos sites e lojas, visando achar os materiais de melhor qualidade e preços.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 8**
 ### ❤**DATA: 08/04/2024**
+Começamos o planejamento do design das telas do app, de maneira agradável ao usuário e que seja intuitivo.
+
 ### ❤**DATA: 12/04/2024**
+Fizemos a prévia da maquete em um aplicativo de modelagem 3D, vendo de que maneira ficaria melhor para apresentarmos nosso projeto.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 9**
 ### ❤**DATA: 15/04/2024**
-
 Apresentamos para a sala a proposta do nosso projeto e recebemos um feedback positivo dos professores.
 
 ### ❤**DATA: 19/04/2024**
+Fizemos pesquisas aprofundadas sobre artigos e começamos a escrever a prévia do restante do desenvolvimento. 
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 10**
 ### ❤**DATA: 22/04/2024**
+Começamos a escrever os códigos para encaixar nosso design em alguns softwares que pesquisamos.
+
 ### ❤**DATA: 26/04/2024**
+Assistimos alguns vídeos sobre os softwares que pesquisamos e discutimos com a parte de desenvolvimentos qual seria o melhor.
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 11**
 ### ❤**DATA: 29/04/2024**

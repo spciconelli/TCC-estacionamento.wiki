@@ -116,50 +116,48 @@ Vimos vídeos que sugeriam fazer o aplicativo no AppInventor, tentamos alguns pr
 Começamos a desenvolver alguns códigos para a parte do arduino que cumpriam algo parecido para ver de fato a dificuldade que teríamos.
 
 ### ❤**DATA: 24/05/2024**
-
+Como chegaram algumas coisas, nos fomos a sala maker testar com alguns equipamentos junto com materiais que emprestamos do professor.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### ❤**DATA: 27/05/2024 a 31/05/2024**
-
+Nos reunimos e discutimos melhorias na parte da documentação e também começamos a comprar os materiais necessários para a maquete.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### ❤**DATA: 03/06/2024 a 07/06/2024**
-
+Vimos alguns vídeos de como fazer a maquete de um estacionamento, fizemos alguns testes de como faríamos alguns detalhes, como arvores.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### ❤**DATA: 10/06/2024 a 14/06/2024**
-
+Terminamos a parte da metodologia fizemos alguns rascunhos, pedimos a orientação de algumas pessoas que já fizeram para comparar a nossa e melhorar se possível.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### ❤**DATA: 17/06/2024 a 21/06/2024**
-
-
+Fizemos a inscrição para a Bragantec e fizemos a parte inicial da maquete, como encapar o isopor com o eva verde para simular um gramado, e também com um eva cinza para fazer um asfalto, demarcamos os tamanhos das vagas.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### ❤**DATA: 24/06/2024 a 28/06/2024**
-
-
-
+Vinculamos o projeto a Bragantec e nessa semana também trouxemos alguns carrinhos de brinquedo para ter uma visão melhor de como teria que ficar a nossa maquete e também começamos a fazer algumas arvores.
+Fizemos algumas plaquinhas de vagas para deficientes e para idosos.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### ❤**DATA: 01/07/2024 a 05/07/2024**
-
-
+Entramos no AppInventor, mexemos em algumas coisas para descobrir algumas coisas, descobrimos como funciona o site e começamos um design teste.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### ❤**DATA: 08/07/2024 a 12/07/2024**
-
+Usamos o design teste para tentar aprimorar porem não deu certo, porque ficou feio já que a tabela não quis funcionar e por mais que tenhamos descobertos como funciona o site, no final descobrimos que não sabíamos tanto assim.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### ❤**DATA: 15/07/2024 a 19/07/2024**
-
+Deixamos de lado um pouco a programação e pensamos no artigo, como desenvolver a introdução da metodologia.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### ❤**DATA: 22/07/2024 a 26/07/2024**
-
+Com a volta das aulas, voltamos a pensar na parte funcional do projeto, ou seja a programação. Perguntamos ao orientador se o site que estávamos utilizando era o ideal, mas ele sugeriu que usássemos o Kodular, por ser mais completo e ter mais funções que o App Inventor.
+Decidimos replicar o que tínhamos no App Inventor para o Kodular para explorarmos o site e as suas funcionalidades.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-### ❤**DATA: 08/07/2024 a 12/07/2024**
-
+### ❤**DATA: 29/07/2024 a 02/08/2024**
+Ainda estamos descobrindo as funcionalidades do Kodular enquanto programamos em paralelo as descobertas. Por ora o site tem se provado mais funcional que o anterior, mesmo que tenhamos dificuldades por não conhecermos todas as funções, mas está dando certo.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### ❤**DATA: 08/07/2024 a 12/07/2024**

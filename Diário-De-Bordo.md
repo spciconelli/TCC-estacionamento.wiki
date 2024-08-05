@@ -96,25 +96,28 @@ Assistimos alguns vídeos sobre os softwares que pesquisamos e discutimos com a 
 Nessa semana o orientador nos passou o passo a passo de como fazer a pesquisa da metodologia.
 
 ### ❤**DATA: 03/05/2024**
-
+Nessa semana vimos alguns vídeos de como fazer a metodologia e começamos alguns rascunhos
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 12**
 ### ❤**DATA: 06/05/2024**
-
-
+Começamos a parte metodológica da parte escrita, e atualizamos as páginas do diário de bordo.
 
 ### ❤**DATA: 10/05/2024**
+Fizemos testes de alguns equipamentos eletrônicos que chegaram e que vamos usar no projeto. 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 13**
 ### ❤**DATA: 13/05/2024**
+No site Figma Começamos, os rascunhos das telas do aplicativo, discutindo sobre quais designs seriam melhor para os usuários.
 
 ### ❤**DATA: 17/05/2024**
+Vimos vídeos que sugeriam fazer o aplicativo no AppInventor, tentamos alguns projetos parecidos com a nossa ideia principal.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### ❤**DATA: 20/05/2024**
-
-
+Começamos a desenvolver alguns códigos para a parte do arduino que cumpriam algo parecido para ver de fato a dificuldade que teríamos.
 
 ### ❤**DATA: 24/05/2024**
+
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### ❤**DATA: 27/05/2024 a 31/05/2024**
 

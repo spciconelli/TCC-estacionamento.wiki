@@ -166,19 +166,18 @@ Por enquanto, continuamos a aperfeiçoar o nosso design, para deixar mais atrati
 A plataforma Kodular é uma plataforma boa, mas não nos adaptamos a ela da forma que imaginamos que poderia vir a ocorrer, o que nos deixou um pouco frustrados, mas por enquanto, como já dito antes, continuaremos procurando plataformas que nos auxilie da melhor forma possível para que o nosso projeto de TCC seja concluído.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
  ### ❤**DATA: 19/08/2024 a 23/08/2024**
-
+ Nesta semana, recebemos a excelente notícia de que fomos aprovados para participar da feira Bragantec 2024, uma conquista que nos deixou muito felizes e motivados. Além disso, recebemos os feedbacks dos avaliadores, que lemos com bastante atenção para entender os pontos que precisam de melhorias. Com base nas sugestões, já iniciamos o processo de ajustes necessários, focando em aprimorar o nosso projeto para que ele fique ainda mais alinhado com as expectativas da feira. Estamos empenhados em aplicar essas recomendações para alcançar o melhor resultado possível.
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### ❤**DATA: 26/08/2024 a 30/08/2024**
 
-
-
+ Seguindo as orientações dos feedbacks recebidos, realizamos alterações no documento do artigo, ajustando pontos importantes para melhorar a clareza e a apresentação das informações. Além disso, fizemos modificações em alguns aspectos do desenvolvimento do aplicativo, aprimorando funcionalidades e corrigindo detalhes que foram apontados pelos avaliadores. Estamos comprometidos em refinar o projeto para garantir que ele atenda aos critérios de qualidade esperados.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### ❤**DATA: 02/09/2024 a 06/09/2024**
 
-
+ A nossa orientadora do nosso tcc, nos disse para fazermos a revisão blibliografica do artigo, nos deu uma aula explicando o passo a passo, e começamos a desenvolve-lo.
 
 
 

@@ -160,9 +160,27 @@ Decidimos replicar o que tínhamos no App Inventor no Kodular para explorarmos o
 Ainda estamos descobrindo as funcionalidades do Kodular, enquanto programamos em paralelo a plataforma anterior. Por ora o site tem se provado mais funcional que o anterior, mesmo que tenhamos dificuldades por não conhecermos todas as funções, mas está dando certo.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-### ❤**DATA: 08/07/2024 a 12/07/2024**
+### ❤**DATA: 05/08/2024 a 09/08/2024**
 Hoje concluímos que, apesar do App Inventor ser um projeto parado e ser uma plataforma mais rasa em relação às suas funcionalidades, ele será a ferramenta de programação que usaremos. Caso tudo dê errado, já estamos procurando meios, ou seja, plataformas similares, para compor o tempo que gastamos aos utilizar esse meio de programação.
 Por enquanto, continuamos a aperfeiçoar o nosso design, para deixar mais atrativo e incentivar as pessoas a querer explorar nosso trabalho, mesmo sabendo que estamos usando o melhor que a plataforma tem a nos oferecer em design, ainda deixa a desejar visualmente.
 A plataforma Kodular é uma plataforma boa, mas não nos adaptamos a ela da forma que imaginamos que poderia vir a ocorrer, o que nos deixou um pouco frustrados, mas por enquanto, como já dito antes, continuaremos procurando plataformas que nos auxilie da melhor forma possível para que o nosso projeto de TCC seja concluído.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-### ❤**DATA: 08/07/2024 a 12/07/2024**
+ ### ❤**DATA: 19/08/2024 a 23/08/2024**
+
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+### ❤**DATA: 26/08/2024 a 30/08/2024**
+
+
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+### ❤**DATA: 02/09/2024 a 06/09/2024**
+
+
+
+
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+### ❤**DATA: 09/09/2024 a 13/09/2024**

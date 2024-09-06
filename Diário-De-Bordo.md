@@ -112,74 +112,83 @@ No site Figma Começamos, os rascunhos das telas do aplicativo, discutindo sobre
 ### ❤**DATA: 17/05/2024**
 Vimos vídeos que sugeriam fazer o aplicativo no AppInventor, tentamos alguns projetos parecidos com a nossa ideia principal.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-### ❤**DATA: 20/05/2024**
-Começamos a desenvolver alguns códigos para a parte do arduino que cumpriam algo parecido para ver de fato a dificuldade que teríamos.
-
-### ❤**DATA: 24/05/2024**
-Como chegaram algumas coisas, nos fomos a sala maker testar com alguns equipamentos junto com materiais que emprestamos do professor.
+## **Semana 14**
+### ❤**DATA: 20/05/2024 a 24/05/2024**
+  Começamos a desenvolver alguns códigos para a parte do arduino que cumpriam algo parecido para ver de fato a dificuldade que teríamos. Também chegaram algumas de nossas encomendas e nos fomos a sala maker testar com alguns equipamentos junto com materiais que emprestamos do professor.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+## **Semana 15**
 ### ❤**DATA: 27/05/2024 a 31/05/2024**
-Nos reunimos e discutimos melhorias na parte da documentação e também começamos a comprar os materiais necessários para a maquete.
+  Nos reunimos e discutimos melhorias na parte da documentação e também começamos a comprar os materiais necessários para a maquete.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+## **Semana 16**
 ### ❤**DATA: 03/06/2024 a 07/06/2024**
-Vimos alguns vídeos de como fazer a maquete de um estacionamento, fizemos alguns testes de como faríamos alguns detalhes, como arvores.
+  Vimos alguns vídeos de como fazer a maquete de um estacionamento, fizemos alguns testes de como faríamos alguns detalhes, como arvores.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+## **Semana 17**
 ### ❤**DATA: 10/06/2024 a 14/06/2024**
-Terminamos a parte da metodologia fizemos alguns rascunhos, pedimos a orientação de algumas pessoas que já fizeram para comparar a nossa e melhorar se possível.
+  Terminamos a parte da metodologia fizemos alguns rascunhos, pedimos a orientação de algumas pessoas que já fizeram para comparar a nossa e melhorar se possível.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+## **Semana 18**
 ### ❤**DATA: 17/06/2024 a 21/06/2024**
-Fizemos a inscrição para a Bragantec e fizemos a parte inicial da maquete, como encapar o isopor com o eva verde para simular um gramado, e também com um eva cinza para fazer um asfalto, demarcamos os tamanhos das vagas.
+  Fizemos a inscrição para a Bragantec e fizemos a parte inicial da maquete, como encapar o isopor com o eva verde para simular um gramado, e também com um eva cinza para fazer um asfalto, demarcamos os tamanhos das vagas.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+## **Semana 19**
 ### ❤**DATA: 24/06/2024 a 28/06/2024**
-Vinculamos o projeto a Bragantec e nessa semana também trouxemos alguns carrinhos de brinquedo para ter uma visão melhor de como teria que ficar a nossa maquete e também começamos a fazer algumas arvores.
+  Vinculamos o projeto a Bragantec e nessa semana também trouxemos alguns carrinhos de brinquedo para ter uma visão melhor de como teria que ficar a nossa maquete e também começamos a fazer algumas arvores.
 Fizemos algumas plaquinhas de vagas para deficientes e para idosos.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+## **Semana 20**
 ### ❤**DATA: 01/07/2024 a 05/07/2024**
-Entramos no AppInventor, mexemos em algumas coisas para descobrir algumas coisas, descobrimos como funciona o site e começamos um design teste.
+  Entramos no AppInventor, mexemos em algumas coisas para descobrir algumas coisas, descobrimos como funciona o site e começamos um design teste.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+## **Semana 21**
 ### ❤**DATA: 08/07/2024 a 12/07/2024**
-Usamos o design teste para tentar aprimorar porem não deu certo, porque ficou feio já que a tabela não quis funcionar e por mais que tenhamos descobertos como funciona o site, no final descobrimos que não sabíamos tanto assim.
+  Usamos o design teste para tentar aprimorar porem não deu certo, porque ficou feio já que a tabela não quis funcionar e por mais que tenhamos descobertos como funciona o site, no final descobrimos que não sabíamos tanto assim.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+## **Semana 22**
 ### ❤**DATA: 15/07/2024 a 19/07/2024**
-Deixamos de lado um pouco a programação e pensamos no artigo, como desenvolver a introdução da metodologia.
+  Deixamos de lado um pouco a programação e pensamos no artigo, como desenvolver a introdução da metodologia.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+## **Semana 23**
 ### ❤**DATA: 22/07/2024 a 26/07/2024**
-Com a volta das aulas, voltamos a pensar na parte funcional do projeto, ou seja a programação. Perguntamos ao nosso orientador se o site que estávamos utilizando era o ideal, mas ele sugeriu que usássemos o Kodular, por ser mais completo e ter mais funções que o App Inventor, por mais que seja muito similar.
+  Com a volta das aulas, voltamos a pensar na parte funcional do projeto, ou seja a programação. Perguntamos ao nosso orientador se o site que estávamos utilizando era o ideal, mas ele sugeriu que usássemos o Kodular, por ser mais completo e ter mais funções que o App Inventor, por mais que seja muito similar.
 Decidimos replicar o que tínhamos no App Inventor no Kodular para explorarmos o site e as suas funcionalidades.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+## **Semana 24**
 ### ❤**DATA: 29/07/2024 a 02/08/2024**
-Ainda estamos descobrindo as funcionalidades do Kodular, enquanto programamos em paralelo a plataforma anterior. Por ora o site tem se provado mais funcional que o anterior, mesmo que tenhamos dificuldades por não conhecermos todas as funções, mas está dando certo.
+  Ainda estamos descobrindo as funcionalidades do Kodular, enquanto programamos em paralelo a plataforma anterior. Por ora o site tem se provado mais funcional que o anterior, mesmo que tenhamos dificuldades por não conhecermos todas as funções, mas está dando certo.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+## **Semana 25**
 ### ❤**DATA: 05/08/2024 a 09/08/2024**
-Hoje concluímos que, apesar do App Inventor ser um projeto parado e ser uma plataforma mais rasa em relação às suas funcionalidades, ele será a ferramenta de programação que usaremos. Caso tudo dê errado, já estamos procurando meios, ou seja, plataformas similares, para compor o tempo que gastamos aos utilizar esse meio de programação.
+  Hoje concluímos que, apesar do App Inventor ser um projeto parado e ser uma plataforma mais rasa em relação às suas funcionalidades, ele será a ferramenta de programação que usaremos. Caso tudo dê errado, já estamos procurando meios, ou seja, plataformas similares, para compor o tempo que gastamos aos utilizar esse meio de programação.
 Por enquanto, continuamos a aperfeiçoar o nosso design, para deixar mais atrativo e incentivar as pessoas a querer explorar nosso trabalho, mesmo sabendo que estamos usando o melhor que a plataforma tem a nos oferecer em design, ainda deixa a desejar visualmente.
 A plataforma Kodular é uma plataforma boa, mas não nos adaptamos a ela da forma que imaginamos que poderia vir a ocorrer, o que nos deixou um pouco frustrados, mas por enquanto, como já dito antes, continuaremos procurando plataformas que nos auxilie da melhor forma possível para que o nosso projeto de TCC seja concluído.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
- ### ❤**DATA: 19/08/2024 a 23/08/2024**
- Nesta semana, recebemos a excelente notícia de que fomos aprovados para participar da feira Bragantec 2024, uma conquista que nos deixou muito felizes e motivados. Além disso, recebemos os feedbacks dos avaliadores, que lemos com bastante atenção para entender os pontos que precisam de melhorias. Com base nas sugestões, já iniciamos o processo de ajustes necessários, focando em aprimorar o nosso projeto para que ele fique ainda mais alinhado com as expectativas da feira. Estamos empenhados em aplicar essas recomendações para alcançar o melhor resultado possível.
-
+ ## **Semana 26**
+### ❤**DATA: 19/08/2024 a 23/08/2024**
+  Nesta semana, recebemos a excelente notícia de que fomos aprovados para participar da feira Bragantec 2024, uma conquista que nos deixou muito felizes e motivados. Além disso, recebemos os feedbacks dos avaliadores, que lemos com bastante atenção para entender os pontos que precisam de melhorias. Com base nas sugestões, já iniciamos o processo de ajustes necessários, focando em aprimorar o nosso projeto para que ele fique ainda mais alinhado com as expectativas da feira. Estamos empenhados em aplicar essas recomendações para alcançar o melhor resultado possível.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ### ❤**DATA: 26/08/2024 a 30/08/2024**
-
- Seguindo as orientações dos feedbacks recebidos, realizamos alterações no documento do artigo, ajustando pontos importantes para melhorar a clareza e a apresentação das informações. Além disso, fizemos modificações em alguns aspectos do desenvolvimento do aplicativo, aprimorando funcionalidades e corrigindo detalhes que foram apontados pelos avaliadores. Estamos comprometidos em refinar o projeto para garantir que ele atenda aos critérios de qualidade esperados.
+  Seguindo as orientações dos feedbacks recebidos, realizamos alterações no documento do artigo, ajustando pontos importantes para melhorar a clareza e a apresentação das informações. Além disso, fizemos modificações em alguns aspectos do desenvolvimento do aplicativo, aprimorando funcionalidades e corrigindo detalhes que foram apontados pelos avaliadores. Estamos comprometidos em refinar o projeto para garantir que ele atenda aos critérios de qualidade esperados.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+## **Semana 27**
 ### ❤**DATA: 02/09/2024 a 06/09/2024**
-
- A nossa orientadora do nosso tcc, nos disse para fazermos a revisão blibliografica do artigo, nos deu uma aula explicando o passo a passo, e começamos a desenvolve-lo.
+  A nossa orientadora do nosso tcc, nos disse para fazermos a revisão blibliografica do artigo, nos deu uma aula explicando o passo a passo, e começamos a desenvolve-lo.
 
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
+## **Semana 28**
 ### ❤**DATA: 09/09/2024 a 13/09/2024**

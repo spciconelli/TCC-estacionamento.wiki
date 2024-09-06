@@ -1,44 +1,28 @@
 ## **Semana 1**
-### ❤**DATA: 19/02/2024**
-
-Hoje foi apresentada a proposta de formação de grupos para o inicio do desenvolvimento do projeto de TCC.
+### ❤**DATA: 19/02/2024 a 23/02/2024**
+  Hoje foi apresentada a proposta de formação de grupos para o inicio do desenvolvimento do projeto de TCC.
 Formamos o grupo neste mesmo dia e determinamos as funções e decidimos qual seria o tema, que será "gerenciar
 vagas de estacionamentos".
-
-### ❤**DATA: 23/02/2024**
-
-Tivemos uma aula com instruções sobre como formular citações no artigo do nosso TCC. Recebemos um PDF que tinha como
+  Tivemos uma aula com instruções sobre como formular citações no artigo do nosso TCC. Recebemos um PDF que tinha como
 conteúdo Sistemas Operacionais e Softwares Aplicativos, retiramos trechos e fizemos citações diretas e indiretas 
 como ensinado em sala.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 2**
-### ❤**DATA: 26/02/2024**
-
-A orientadora da parte escrita do trabalho nos ensinou como fazer uma introdução e a fazer citações.
-
-### ❤**DATA: 01/02/2024**
-
-A gerente da documentação orientou os integrantes da mesma a procurarem artigos e trechos que
+### ❤**DATA: 26/02/2024 a 01/02/2024**
+  A orientadora da parte escrita do trabalho nos ensinou como fazer uma introdução e a fazer citações.
+  A gerente da documentação orientou os integrantes da mesma a procurarem artigos e trechos que
 comprovassem a eficácia do projeto.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## **Semana 3**
-### ❤**DATA: 04/03/2024**
-
-Começamos a escrever a prévia da introdução do artigo. Também tiramos duvidas acerca da escrita.
-
-### ❤**DATA: 08/03/2024**
-
-Entregamos a prévia da introdução do artigo.
+### ❤**DATA: 04/03/2024 a 08/03/2024**
+  Começamos a escrever a prévia da introdução do artigo. Também tiramos duvidas acerca da escrita.
+  Entregamos a prévia da introdução do artigo.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 4**
-### ❤**DATA: 11/03/2024**
-
-Fizemos uma pesquisa e listamos os materiais necessários para o projeto.
-
-### ❤**DATA: 15/03/2024**
-
+### ❤**DATA: 11/03/2024 a 15/03/2024**
+  Fizemos uma pesquisa e listamos os materiais necessários para o projeto.
 Apresentamos para os professores a pesquisa e pedimos orientação sobre algumas duvidas.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 5**

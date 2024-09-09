@@ -128,7 +128,7 @@ Fizemos algumas plaquinhas de vagas para deficientes e para idosos.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 20**
 ### ❤**DATA: 01/07/2024 a 05/07/2024**
-  Entramos no AppInventor, mexemos em algumas coisas para descobrir algumas coisas, descobrimos como funciona o site e começamos um design teste.
+Entramos no AppInventor e começamos a explorar a plataforma, experimentando várias funcionalidades para entender melhor como tudo funciona. Durante esse processo, descobrimos como o site opera e iniciamos um design teste para avaliar suas possibilidades e limites.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 21**
@@ -138,7 +138,7 @@ Fizemos algumas plaquinhas de vagas para deficientes e para idosos.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 22**
 ### ❤**DATA: 15/07/2024 a 19/07/2024**
-  Deixamos de lado um pouco a programação e pensamos no artigo, como desenvolver a introdução da metodologia.
+ Deixamos um pouco de lado a programação para focar no artigo e começamos a pensar em como desenvolver a introdução da metodologia. Passamos um tempo discutindo e planejando como apresentar os métodos que utilizamos, para garantir que a introdução da metodologia fosse clara e bem estruturada
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 23**
@@ -153,7 +153,7 @@ Decidimos replicar o que tínhamos no App Inventor no Kodular para explorarmos o
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 25**
-### ❤**DATA: 05/08/2024 a 09/08/2024**
+ ❤**DATA: 05/08/2024 a 09/08/2024**
   Hoje concluímos que, apesar do App Inventor ser um projeto parado e ser uma plataforma mais rasa em relação às suas funcionalidades, ele será a ferramenta de programação que usaremos. Caso tudo dê errado, já estamos procurando meios, ou seja, plataformas similares, para compor o tempo que gastamos aos utilizar esse meio de programação.
 Por enquanto, continuamos a aperfeiçoar o nosso design, para deixar mais atrativo e incentivar as pessoas a querer explorar nosso trabalho, mesmo sabendo que estamos usando o melhor que a plataforma tem a nos oferecer em design, ainda deixa a desejar visualmente.
 A plataforma Kodular é uma plataforma boa, mas não nos adaptamos a ela da forma que imaginamos que poderia vir a ocorrer, o que nos deixou um pouco frustrados, mas por enquanto, como já dito antes, continuaremos procurando plataformas que nos auxilie da melhor forma possível para que o nosso projeto de TCC seja concluído.

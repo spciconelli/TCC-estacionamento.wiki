@@ -169,7 +169,7 @@ A plataforma Kodular é uma plataforma boa, mas não nos adaptamos a ela da form
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 27**
 ### ❤**DATA: 02/09/2024 a 06/09/2024**
-  A nossa orientadora do nosso tcc, nos disse para fazermos a revisão blibliografica do artigo, nos deu uma aula explicando o passo a passo, e começamos a desenvolve-lo.
+  A nossa orientadora de TCC nos explicou como fazer a revisão bibliográfica do artigo, dando uma aula passo a passo sobre o processo. Depois disso, começamos a trabalhar na revisão seguindo as orientações dela. Além disso, também fizemos a parte da metodologia, como ela pediu, detalhando os métodos e procedimentos que usamos na pesquisa.
 
 
 

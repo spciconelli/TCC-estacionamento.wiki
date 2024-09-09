@@ -91,11 +91,10 @@ Fizemos testes de alguns equipamentos eletrônicos que chegaram e que vamos usar
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 13**
 ### ❤**DATA: 13/05/2024**
-No site Figma Começamos, os rascunhos das telas do aplicativo, discutindo sobre quais designs seriam melhor para os usuários.
+No site Figma, começamos a criar os rascunhos das telas do aplicativo, discutindo quais designs seriam mais eficazes e atraentes para os usuários. Através dessas discussões, buscamos encontrar a melhor forma de apresentar as informações e funcionalidades de maneira intuitiva e visualmente agradável.
 
 ### ❤**DATA: 17/05/2024**
-Vimos vídeos que sugeriam fazer o aplicativo no AppInventor, tentamos alguns projetos parecidos com a nossa ideia principal.
----------------------------------------------------------------------------------------------------------------------------------------------------------
+Assistimos a vídeos que sugeriam criar o aplicativo usando o AppInventor e decidimos experimentar alguns projetos semelhantes à nossa ideia principal. Isso nos ajudou a entender melhor as funcionalidades da plataforma e a ajustar nosso próprio projeto com base nas experiências observadas.---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 14**
 ### ❤**DATA: 20/05/2024 a 24/05/2024**
   Começamos a desenvolver alguns códigos para a parte do arduino que cumpriam algo parecido para ver de fato a dificuldade que teríamos. Também chegaram algumas de nossas encomendas e nos fomos a sala maker testar com alguns equipamentos junto com materiais que emprestamos do professor.
@@ -103,17 +102,15 @@ Vimos vídeos que sugeriam fazer o aplicativo no AppInventor, tentamos alguns pr
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 15**
 ### ❤**DATA: 27/05/2024 a 31/05/2024**
-  Nos reunimos e discutimos melhorias na parte da documentação e também começamos a comprar os materiais necessários para a maquete.
-
+Nos reunimos para discutir melhorias na documentação e também começamos a comprar os materiais necessários para a maquete. A reunião nos ajudou a identificar áreas que precisavam de ajustes e a planejar a aquisição dos itens para garantir que a maquete ficasse conforme o esperado.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 16**
 ### ❤**DATA: 03/06/2024 a 07/06/2024**
-  Vimos alguns vídeos de como fazer a maquete de um estacionamento, fizemos alguns testes de como faríamos alguns detalhes, como arvores.
-
+Assistimos a alguns vídeos sobre como criar a maquete de um estacionamento e fizemos testes para definir como iríamos adicionar certos detalhes, como as árvores. Experimentamos diferentes abordagens para garantir que os elementos fossem bem integrados e visualmente atraentes.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 17**
 ### ❤**DATA: 10/06/2024 a 14/06/2024**
-  Terminamos a parte da metodologia fizemos alguns rascunhos, pedimos a orientação de algumas pessoas que já fizeram para comparar a nossa e melhorar se possível.
+Concluímos a parte da metodologia e fizemos alguns rascunhos iniciais. Em seguida, pedimos orientação a pessoas que já passaram por esse processo para comparar nosso trabalho com o deles e buscar sugestões de melhorias, se possível
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 18**
@@ -149,11 +146,11 @@ Decidimos replicar o que tínhamos no App Inventor no Kodular para explorarmos o
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 24**
 ### ❤**DATA: 29/07/2024 a 02/08/2024**
-  Ainda estamos descobrindo as funcionalidades do Kodular, enquanto programamos em paralelo a plataforma anterior. Por ora o site tem se provado mais funcional que o anterior, mesmo que tenhamos dificuldades por não conhecermos todas as funções, mas está dando certo.
-
+Continuamos explorando as funcionalidades do Kodular enquanto programamos em paralelo na plataforma anterior. Até agora, o Kodular tem se mostrado mais funcional, embora ainda enfrentemos dificuldades devido ao desconhecimento de algumas funções. Apesar desses desafios, estamos conseguindo avançar e obter bons resultados.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 ## **Semana 25**
  ❤**DATA: 05/08/2024 a 09/08/2024**
+
   Hoje concluímos que, apesar do App Inventor ser um projeto parado e ser uma plataforma mais rasa em relação às suas funcionalidades, ele será a ferramenta de programação que usaremos. Caso tudo dê errado, já estamos procurando meios, ou seja, plataformas similares, para compor o tempo que gastamos aos utilizar esse meio de programação.
 Por enquanto, continuamos a aperfeiçoar o nosso design, para deixar mais atrativo e incentivar as pessoas a querer explorar nosso trabalho, mesmo sabendo que estamos usando o melhor que a plataforma tem a nos oferecer em design, ainda deixa a desejar visualmente.
 A plataforma Kodular é uma plataforma boa, mas não nos adaptamos a ela da forma que imaginamos que poderia vir a ocorrer, o que nos deixou um pouco frustrados, mas por enquanto, como já dito antes, continuaremos procurando plataformas que nos auxilie da melhor forma possível para que o nosso projeto de TCC seja concluído.
